@@ -5,8 +5,8 @@
 
 **Tensor Forge** is an open-source interactive engineering sandbox game where players **invent, wire, and benchmark novel neural network architectures** from scratch—and battle parameter-matched classical baselines (**Standard MLP**, **1D-CNN**, **ResNet**, and the final **Mixture-of-Experts (MoE) Boss**) in real time.
 
-![Tensor Forge Gameplay](<img width="1420" height="764" alt="image" src="https://github.com/user-attachments/assets/2edbd4be-0339-4ba1-a72e-e01f71a2131f" />
-)
+<img width="1420" height="764" alt="image" src="https://github.com/user-attachments/assets/e14b90d2-b4f7-4b6e-ab63-2d8c1d268dbf" />
+
 
 ---
 
