@@ -1,4 +1,5 @@
 # ⚡ Tensor Forge: Visual AI Architecture Sandbox & PyTorch Game
+[![DOI](https://zenodo.org/badge/github/1481741069.svg)](https://doi.org/10.5281/zenodo.24772077)
 
 **Author:** Arsenii Shabrov  
 **Tech Stack:** Python, PyTorch, HTML5 Canvas, Scikit-Learn  
@@ -42,3 +43,9 @@
 Have an idea for a new neuron basis, local learning rule (without backpropagation), or scientific benchmark dataset?
 * Open a **GitHub Issue** or **Discussion** in this repository!
 * Or use the built-in **Feedback / Idea** button inside the game to save new mechanics proposals.
+1. 
+---
+
+## 📜 Citation
+
+bibtex @software{tensor_forge_game_2026, author       = {Shabrov, Arsenii}, title        = {Tensor Forge v2.5: An Open-Source Visual Sandbox Game for Inventing and Benchmarking Neural Network Architectures in PyTorch}, year         = {2026}, publisher    = {Zenodo}, version      = {v2.5}, doi          = {10.5281/zenodo.24772077}, url          = {https://doi.org/10.5281/zenodo.24772077} }    
